@@ -1,0 +1,9 @@
+cpt_code,cpt_description,category
+99213,Established patient office visit,Evaluation & Management
+70551,MRI brain without contrast,Diagnostic Imaging
+72148,MRI lumbar spine without contrast,Diagnostic Imaging
+73721,MRI lower-extremity joint without contrast,Diagnostic Imaging
+73030,X-ray shoulder,Diagnostic Imaging
+97110,Therapeutic exercises,Physical Therapy
+93000,Electrocardiogram,Cardiology
+85025,Complete blood count,Laboratory

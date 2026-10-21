@@ -1,0 +1,9 @@
+provider_id,provider_name,specialty,region
+P001,Harbor Medical Group,Primary Care,West
+P002,Pacific Imaging Center,Diagnostic Imaging,West
+P003,Mesa Orthopedics,Orthopedics,West
+P004,North County Neurology,Neurology,West
+P005,Sunrise Family Health,Primary Care,Southwest
+P006,Valley Sports Medicine,Sports Medicine,Southwest
+P007,Coastal Spine Clinic,Orthopedics,West
+P008,Evergreen Internal Medicine,Internal Medicine,Northwest
